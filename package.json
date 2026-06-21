@@ -1,0 +1,26 @@
+{
+  "name": "bot-keuangan-telegram",
+  "version": "1.0.0",
+  "description": "Bot Telegram pencatat keuangan pribadi dengan Google Spreadsheet",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "prod": "node index.js",
+    "dev": "nodemon --config nodemon.json index.js",
+    "webhook:set": "node scripts/set-webhook.js",
+    "webhook:delete": "node scripts/delete-webhook.js",
+    "spreadsheet:init:gas": "node scripts/init-spreadsheet-apps-script.js"
+  },
+  "keywords": ["telegram", "bot", "keuangan", "google-sheets"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "googleapis": "^131.0.0",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
